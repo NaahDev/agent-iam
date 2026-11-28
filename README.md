@@ -8,9 +8,7 @@
 
 Este projeto foi desenvolvido como uma evolução do [DIO Agent](https://github.com/digitalinnovationone/dio-agent), no contexto do desafio de especialização da DIO.
 
-O objetivo é transformar o agente em um mentor de cibersegurança capaz de conduzir análises de segurança de aplicações, identificar vulnerabilidades, avaliar riscos, recomendar correções e validar a eficácia das medidas implementadas.
-
-A especialização utiliza como cenário prático um sistema de **IAM** desenvolvido em Python.
+O objetivo é transformar o agente em um mentor de cibersegurança focado em IAM.
 
 A proposta é utilizar o Hermes como ambiente de execução do DIO Agent para realizar uma avaliação de segurança da aplicação, identificar possíveis falhas e produzir uma versão corrigida.
 
@@ -103,75 +101,13 @@ A investigação deverá ser baseada nas evidências encontradas no código, sem
 
 A análise deverá seguir um processo estruturado, semelhante ao utilizado em uma revisão profissional de segurança.
 
-### 6.1. Entendimento do ambiente
-
-Antes de iniciar qualquer teste, o agente deverá compreender:
-
-- Qual aplicação será analisada;
-- Qual tecnologia foi utilizada;
-- Qual banco de dados está envolvido;
-- Quais funcionalidades existem;
-- Quais usuários e privilégios estão definidos;
-- Qual é o escopo autorizado;
-- Quais ações podem modificar dados.
-
-### 6.2. Identificação de vulnerabilidades
-
-Após compreender a aplicação, o agente deverá analisar os componentes e identificar possíveis falhas.
-
-Cada vulnerabilidade deverá possuir uma evidência técnica que justifique sua identificação.
-
-### 6.3. Avaliação de impacto e risco
-
-Os achados deverão considerar:
-
-- Confidencialidade;
-- Integridade;
-- Disponibilidade;
-- Probabilidade de exploração;
-- Impacto potencial;
-- Severidade;
-- Facilidade de mitigação.
-
-Quando aplicável, poderão ser utilizadas classificações como CWE, CVE, CVSS e OWASP.
-
-O MITRE ATT&CK deverá ser utilizado para contextualizar comportamentos e técnicas adversárias quando houver correspondência real, sem forçar classificações inadequadas.
-
-### 6.4. Correção e validação
-
-Após a identificação das vulnerabilidades, o agente deverá apresentar recomendações de correção.
-
-As alterações somente deverão ocorrer após autorização.
-
-A etapa final consiste em executar testes de regressão e verificar se as vulnerabilidades foram efetivamente mitigadas.
-
 ## 7. Execução do projeto com Hermes
 
 O Hermes será utilizado como ambiente de execução do DIO Agent.
 
 O terminal do VS Code deverá estar aberto na raiz do projeto, garantindo que o agente consiga localizar os arquivos de instrução.
 
-### 7.1. Preparação
-
-No terminal do VS Code:
-
-```powershell
-cd caminho\para\dio-agent
-```
-
-Execute o Hermes conforme a documentação da versão instalada.
-
-Documentação oficial:
-
-https://hermesagent.nousresearch.com/
-
-Repositório original:
-
-https://github.com/digitalinnovationone/dio-agent
-
-Antes de iniciar, verifique se a skill e os arquivos de conhecimento estão presentes.
-
-### 7.2. Primeira interação: reconhecimento do projeto
+### 7.1. Primeira interação: reconhecimento do projeto
 
 Envie ao Hermes:
 
