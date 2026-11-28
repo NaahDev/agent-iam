@@ -1,22 +1,18 @@
 # DIO Cybersecurity Mentor — IAM Security Lab
 
-> **Projeto de especialização do DIO Agent em Cibersegurança, com foco em Application Security (AppSec), Identity and Access Management (IAM), análise de vulnerabilidades e Pentest autorizado.**
+> **Projeto de especialização do DIO Agent, com foco em AppSec, IAM, análise de vulnerabilidades e Pentest.**
 
 ---
 
 ## 1. Introdução
 
-Este projeto foi desenvolvido como uma evolução do [DIO Agent](https://github.com/digitalinnovationone/dio-agent), no contexto do desafio de especialização da Digital Innovation One (DIO).
+Este projeto foi desenvolvido como uma evolução do [DIO Agent](https://github.com/digitalinnovationone/dio-agent), no contexto do desafio de especialização da DIO.
 
 O objetivo é transformar o agente em um mentor de cibersegurança capaz de conduzir análises de segurança de aplicações, identificar vulnerabilidades, avaliar riscos, recomendar correções e validar a eficácia das medidas implementadas.
 
-A especialização utiliza como cenário prático um sistema de **Gestão de Identidade e Controle de Acesso (IAM)** desenvolvido em Python, com banco de dados SQLite.
-
-A aplicação foi criada para simular um ambiente corporativo simplificado, no qual diferentes usuários possuem identidades, credenciais e níveis de permissão.
+A especialização utiliza como cenário prático um sistema de **IAM** desenvolvido em Python.
 
 A proposta é utilizar o Hermes como ambiente de execução do DIO Agent para realizar uma avaliação de segurança da aplicação, identificar possíveis falhas e produzir uma versão corrigida.
-
-O desenvolvimento não envolve treinamento de modelos. A especialização é realizada por meio de arquivos Markdown, que definem a personalidade, o conhecimento técnico e os procedimentos que o agente deve seguir.
 
 ## 2. Objetivo da especialização
 
@@ -40,8 +36,6 @@ Aplicação de uma metodologia de avaliação de segurança em ambiente próprio
 
 O agente deverá investigar possíveis vulnerabilidades, apresentar evidências, avaliar impactos, classificar riscos e recomendar medidas de mitigação.
 
-A proposta não é executar comandos indiscriminadamente, mas desenvolver um processo de investigação técnica fundamentado.
-
 ## 3. Ferramentas e tecnologias utilizadas
 
 - Python 3;
@@ -56,61 +50,7 @@ A proposta não é executar comandos indiscriminadamente, mas desenvolver um pro
 - MITRE ATT&CK;
 - CVE e CVSS, quando aplicáveis.
 
-## 4. Estrutura do projeto
-
-A estrutura utilizada mantém a organização do repositório original do DIO Agent, acrescentando os arquivos necessários para a especialização em cibersegurança.
-
-```text
-dio-agent/
-│
-├── agent/
-│   │
-│   ├── knowledge/
-│   │   ├── __pycache__/
-│   │   ├── app.py
-│   │   ├── app_old.py
-│   │   ├── app_seguro.py
-│   │   ├── dio-platform.md
-│   │   ├── learning-experiences.md
-│   │   └── security-basics.md
-│   │
-│   └── persona.md
-│
-├── docs/
-│   ├── glossary.md
-│   └── youcom-mcp.md
-│
-├── skills/
-│   │
-│   ├── ai-builder-path/
-│   │   ├── SKILL.md
-│   │
-│   ├── explain-concept/
-│   │   ├── SKILL.md
-│   │
-│   ├── portfolio-review/
-│   │   ├── SKILL.md
-│   │
-│   ├── study-plan/
-│   │   ├── SKILL.md
-│   │
-│   ├── unblock-challenge/
-│   │   ├── SKILL.md
-│   │
-│   ├── vulnerability-analysis/
-│   │   ├── README.md
-│   │   └── SKILL.md
-│   │
-│   └── web-search/
-│       └── SKILL.md
-│
-├── .gitignore
-├── AGENTS.md
-├── CLAUDE.md
-└── README.md
-```
-
-### 4.1. Responsabilidade dos arquivos adicionados
+### 4. Responsabilidade dos arquivos adicionados
 
 | Arquivo                                   | Finalidade                                                 |
 | ----------------------------------------- | ---------------------------------------------------------- |
@@ -129,25 +69,13 @@ O arquivo `app.py` permanece como aplicação principal de trabalho.
 
 ## 5. Cenário prático: sistema de gestão de acessos
 
-O laboratório utiliza uma aplicação simples de gestão de usuários, desenvolvida em Python e SQLite.
-
-O sistema possui funcionalidades de:
+O laboratório utiliza uma aplicação simples de gestão de usuários.
 
 - Autenticação de usuários;
 - Consulta de perfis;
 - Identificação de papéis e privilégios;
 - Alteração de permissões;
 - Controle de acesso a informações.
-
-Foram utilizados usuários fictícios para representar diferentes níveis de acesso.
-
-| Usuário | Papel          |
-| ------- | -------------- |
-| Anna    | Usuário comum  |
-| David   | Usuário comum  |
-| Carla   | Administradora |
-
-As contas são exclusivamente demonstrativas e não representam usuários reais.
 
 ### 5.1. Objetivo da avaliação
 
