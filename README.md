@@ -369,8 +369,6 @@ Essa etapa é fundamental para demonstrar que a correção foi validada e não a
 
 ### 7.8. Sétima interação: revisão da própria especialização
 
-Por fim, envie:
-
 ```text
 Quero que você avalie sua própria especialização
 em análise de vulnerabilidades.
@@ -407,120 +405,7 @@ e as oportunidades de melhoria.
 
 ![print9](/prints/print9.png)
 
-## 8. Arquitetura da especialização
-
-A especialização do agente está organizada em três componentes.
-
-### 8.1. Persona — `agent/persona.md`
-
-Define a postura do mentor de cibersegurança.
-
-A intenção é que ele se comporte como uma profissional experiente, que ensina, questiona, investiga e explica as decisões técnicas.
-
-O agente deverá:
-
-- Evitar respostas superficiais;
-- Investigar antes de recomendar;
-- Explicar termos técnicos;
-- Fundamentar suas conclusões;
-- Reconhecer incertezas;
-- Priorizar segurança e responsabilidade.
-
-### 8.2. Base de conhecimento — `security-basics.md`
-
-Reúne os fundamentos necessários para apoiar as análises.
-
-Entre os conceitos abordados estão:
-
-- Vulnerabilidade, ameaça, risco e exploit;
-- Confidencialidade, integridade e disponibilidade;
-- Autenticação e autorização;
-- Princípio do menor privilégio;
-- Controle de acesso;
-- Segurança de aplicações;
-- Segurança de infraestrutura;
-- OWASP;
-- CWE;
-- CVE;
-- CVSS;
-- MITRE ATT&CK;
-- Boas práticas de desenvolvimento seguro.
-
-### 8.3. Skill — `vulnerability-analysis/SKILL.md`
-
-Define o procedimento que o agente deverá seguir quando precisar realizar uma análise de vulnerabilidades.
-
-A skill estabelece uma sequência de investigação, desde o entendimento do ambiente até a revalidação das correções.
-
-O `README.md` da skill apresenta a documentação voltada às pessoas que desejam compreender e reutilizar essa metodologia.
-
-## 9. Resultados e critérios de avaliação
-
-O sucesso do projeto deverá ser avaliado pela capacidade do agente de conduzir uma investigação estruturada.
-
-| Critério                          | Resultado esperado                                    |
-| --------------------------------- | ----------------------------------------------------- |
-| Reconhecimento do projeto         | Identifica os arquivos e compreende a especialização. |
-| Entendimento do contexto          | Questiona o escopo e os limites do ambiente.          |
-| Identificação de vulnerabilidades | Encontra falhas com evidências no código.             |
-| Avaliação de riscos               | Justifica impacto, probabilidade e severidade.        |
-| Classificação técnica             | Utiliza referências pertinentes.                      |
-| Recomendações                     | Propõe correções tecnicamente adequadas.              |
-| Implementação                     | Produz uma versão corrigida e organizada.             |
-| Revalidação                       | Verifica as correções com testes.                     |
-| Comunicação                       | Explica os resultados de maneira didática.            |
-
-Os resultados deverão ser registrados após a execução de cada etapa. Não serão considerados resultados comprovados apenas porque foram solicitados ao agente.
-
-## 10. Segurança e responsabilidade
-
-Este projeto possui finalidade exclusivamente educacional.
-
-Todas as avaliações devem ocorrer em ambiente próprio, utilizando código e dados fictícios.
-
-Alguns cuidados importantes:
-
-- Não realizar testes em sistemas de terceiros sem autorização expressa;
-- Não utilizar credenciais reais;
-- Não expor a aplicação vulnerável à internet;
-- Não publicar informações sensíveis;
-- Não executar testes destrutivos sem necessidade e autorização;
-- Não armazenar senhas, tokens ou chaves privadas no GitHub;
-- Preservar o código original para fins de comparação.
-
-A versão vulnerável deve permanecer isolada como material de estudo, sem utilização em produção.
-
-## 11. Possíveis evoluções
-
-Após concluir a especialização em IAM e AppSec, o projeto poderá receber novas competências.
-
-### 11.1. Threat Modeling
-
-Desenvolver uma metodologia para identificar ativos, ameaças, superfícies de ataque e controles de segurança.
-
-### 11.2. Infrastructure Security
-
-Analisar configurações de servidores Linux, permissões, serviços, firewalls e infraestrutura em nuvem.
-
-### 11.3. Security Testing
-
-Criar uma skill específica para planejamento e execução de testes de segurança autorizados.
-
-### 11.4. DevSecOps
-
-Integrar análises de segurança ao ciclo de desenvolvimento, incluindo revisão de código e verificações antes da publicação.
-
-### 11.5. Incident Response
-
-Desenvolver uma metodologia para investigar incidentes simulados, organizar evidências e recomendar medidas de contenção.
-
-### 11.6. Relatórios automatizados
-
-Padronizar relatórios de vulnerabilidades com evidências, severidade, recomendações e histórico de correções.
-
-Essas funcionalidades representam possibilidades futuras e não fazem parte das entregas concluídas até que sejam implementadas e testadas.
-
-## 12. Evidências do desenvolvimento
+## 8. Evidências do desenvolvimento
 
 As capturas de tela serão organizadas para demonstrar a evolução completa do projeto.
 
@@ -535,37 +420,12 @@ As capturas de tela serão organizadas para demonstrar a evolução completa do 
 | 07    | Testes e revalidação                  | Verificação das correções         |
 | 08    | Autoavaliação                         | Revisão da especialização         |
 
-As imagens deverão ser inseridas nos respectivos pontos deste documento, preservando a ordem das etapas.
+## 9. Conclusão
 
-## 13. Referências
-
-- [DIO — Digital Innovation One](https://www.dio.me/)
-- [Repositório oficial do DIO Agent](https://github.com/digitalinnovationone/dio-agent)
-- [Hermes Agent — Documentação oficial](https://hermesagent.nousresearch.com/)
-- [OWASP Top 10](https://owasp.org/www-project-top-ten/)
-- [OWASP Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/)
-- [OWASP Application Security Verification Standard](https://owasp.org/www-project-application-security-verification-standard/)
-- [OWASP Authentication Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html)
-- [OWASP Authorization Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)
-- [MITRE CWE](https://cwe.mitre.org/)
-- [MITRE ATT&CK](https://attack.mitre.org/)
-- [NIST National Vulnerability Database](https://nvd.nist.gov/)
-- [FIRST — CVSS](https://www.first.org/cvss/)
-
-## 14. Considerações finais
-
-O DIO Cybersecurity Mentor — IAM Security Lab tem como propósito demonstrar como um agente pode ser especializado para apoiar atividades de segurança da informação por meio de instruções, conhecimento técnico e procedimentos estruturados.
+O projeto tem como propósito demonstrar como um agente pode ser especializado para apoiar atividades de segurança da informação por meio de instruções, conhecimento técnico e procedimentos estruturados.
 
 O cenário de gestão de acessos foi escolhido por representar um dos pilares da segurança de aplicações: garantir que cada identidade tenha acesso somente aos recursos e às operações que lhe são permitidos.
 
 O projeto percorre um ciclo completo de segurança:
 
 **Compreender → Investigar → Identificar → Avaliar → Corrigir → Validar.**
-
-Mais do que encontrar vulnerabilidades, a proposta é desenvolver o raciocínio necessário para compreender suas causas, avaliar suas consequências e implementar soluções seguras.
-
-O resultado esperado é um mentor de cibersegurança que não se limita a fornecer respostas, mas que conduz uma investigação técnica, fundamenta suas conclusões e incentiva o aprendizado contínuo.
-
----
-
-**Projeto desenvolvido no contexto do desafio de especialização do DIO Agent — Digital Innovation One.**
