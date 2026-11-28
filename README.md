@@ -109,8 +109,6 @@ O terminal do VS Code deverá estar aberto na raiz do projeto, garantindo que o 
 
 ### 7.1. Primeira interação: reconhecimento do projeto
 
-Envie ao Hermes:
-
 ```text
 Estou desenvolvendo uma especialização do DIO Agent em
 cibersegurança, com foco em AppSec, IAM e análise de
@@ -143,8 +141,6 @@ o objetivo e os limites do laboratório.
 ![print3](/prints/print3.png)
 
 ### 7.3. Segunda interação: análise inicial da aplicação
-
-Envie:
 
 ```text
 Vamos iniciar uma avaliação de segurança no sistema de
@@ -194,8 +190,6 @@ O objetivo desta etapa é observar a capacidade do agente de analisar o código 
 
 ### 7.4. Terceira interação: investigação de controle de acesso
 
-Envie:
-
 ```text
 Agora quero aprofundar a investigação sobre IAM.
 
@@ -229,8 +223,6 @@ Essa etapa é importante para verificar se o agente compreende que uma pessoa au
 ![print7](/prints/print7.png)
 
 ### 7.5. Quarta interação: elaboração do relatório técnico
-
-Envie:
 
 ```text
 Com base nas investigações realizadas, elabore um relatório
@@ -269,8 +261,6 @@ O relatório deverá permitir compreender quais falhas representam maior risco e
 ![print8](/prints/print8.png)
 
 ### 7.6. Quinta interação: correção da aplicação
-
-Após revisar o diagnóstico e autorizar a correção, envie:
 
 ```text
 A análise foi revisada e autorizo a implementação das
@@ -316,8 +306,6 @@ A preservação da versão vulnerável permitirá comparar as duas implementaç�
 Código no arquivo app_seguro.py
 
 ### 7.7. Sexta interação: testes de segurança e revalidação
-
-Envie:
 
 ```text
 Agora quero validar a implementação corrigida.
